@@ -145,7 +145,7 @@ rabbitmq-data/
 
 # ActiveMQ
 activemq-data/
-
+docs/*
 # SageMath parsed files
 *.sage.py
 
